@@ -973,3 +973,74 @@ main.inicio-main {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+/* Página de proyectos */
+.proyectos-portada {
+  display: block;
+}
+
+
+.proyectos-listado {
+  gap: 1.25rem;
+}
+
+.proyecto-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1rem;
+  color: #000000;
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+  scroll-margin-top: 1rem;
+}
+
+.proyecto-imagen {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  background-color: #171717;
+  border-radius: 0.5rem;
+}
+
+.proyecto-item:nth-of-type(2) .proyecto-imagen {
+  object-fit: contain;
+}
+
+.proyecto-contenido h3 {
+  margin-bottom: 0.5rem;
+  color: #a5262a;
+  font-family: 'Outfit';
+}
+
+.proyecto-contenido p:not(.trayectoria-fecha) {
+  margin-bottom: 1rem;
+  color: #000000;
+  line-height: 1.6;
+}
+
+.proyecto-contenido .btn {
+  display: inline-block;
+}
+
+@media (min-width: 768px) {
+  .proyecto-item {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 2rem;
+    padding: 1.5rem;
+  }
+
+  .proyecto-item:nth-of-type(even) {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+
+  .proyecto-item:nth-of-type(even) .proyecto-imagen {
+    order: 2;
+  }
+
+  .proyecto-imagen {
+    height: 260px;
+  }
+}

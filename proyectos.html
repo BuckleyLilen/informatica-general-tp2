@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
 </head>
 <body>
-  <div id="contenedor">
+  <div id="contenedor" class="pagina-trayectoria">
     <header>
       <div class="logo">
         <h1>BTS</h1>
@@ -33,29 +33,43 @@
       </nav>
     </header>
 
-    <main class="inicio-main">
-      <section class="inicio-seccion">
-        <h2>Proyectos y formatos</h2>
-        <p>La propuesta de BTS también se despliega en campañas sociales, relatos digitales y producciones audiovisuales.</p>
+    <main class="trayectoria-main proyectos-main">
+      <section class="trayectoria-portada proyectos-portada">
+        <div class="trayectoria-portada-texto">
+          <p class="trayectoria-etiqueta">CAMPAÑAS · NARRATIVAS · AUDIOVISUAL</p>
+          <h2>Proyectos que amplían su universo</h2>
+          <p>La propuesta de BTS también se despliega en campañas sociales, relatos digitales y producciones audiovisuales. Explorá algunos proyectos y sus distintas formas de conectar con el público.</p>
+        </div>
       </section>
 
-      <section class="secciones-principales">
-        <article class="card">
-          <h3>LOVE MYSELF y UNICEF</h3>
-          <p>La alianza de BTS y Big Hit con UNICEF comenzó en 2017. La campaña busca contribuir a frenar la violencia y la negligencia, y promover la autoestima y el bienestar de niños y jóvenes.</p>
-          <a class="btn" href="https://www.unicef.org/press-releases/bts-and-big-hit-renew-commitment-love-myself-campaign-support-unicef-ending-violence">Fuente: UNICEF</a>
+      <section class="trayectoria-timeline proyectos-listado" aria-labelledby="titulo-proyectos">
+        <h2 id="titulo-proyectos">Proyectos destacados</h2>
+
+        <article id="love-myself" class="proyecto-item">
+          <img class="proyecto-imagen" src="img/unicef.jpg" alt="BTS junto a UNICEF en la campaña LOVE MYSELF">
+          <div class="proyecto-contenido">
+            <p class="trayectoria-fecha">Campaña social</p>
+            <h3>LOVE MYSELF y UNICEF</h3>
+            <p>La alianza de BTS y Big Hit con UNICEF comenzó en 2017. La campaña busca contribuir a frenar la violencia y la negligencia, y promover la autoestima y el bienestar de niños y jóvenes.</p>
+          </div>
         </article>
 
-        <article class="card">
-          <h3>SAVE ME: relato en formato webtoon</h3>
-          <p>Esta historia digital sigue a siete amigos cuyos caminos se separan. Uno de ellos recibe la posibilidad de volver en el tiempo e intentar ayudarlos.</p>
-          <a class="btn" href="https://www.webtoons.com/es/drama/bts/list?title_no=1740">Fuente: WEBTOON</a>
+        <article id="save-me" class="proyecto-item">
+          <img class="proyecto-imagen" src="img/webtoon.jpg" alt="Portada del webtoon SAVE ME">
+          <div class="proyecto-contenido">
+            <p class="trayectoria-fecha">Relato digital</p>
+            <h3>SAVE ME: una historia en formato webtoon</h3>
+            <p>Esta historia digital sigue a siete amigos cuyos caminos se separan. Uno de ellos recibe la posibilidad de volver en el tiempo e intentar ayudarlos.</p>
+          </div>
         </article>
 
-        <article class="card">
-          <h3>BTS Monuments: Beyond the Star</h3>
-          <p>Esta docuserie de 2023 recorre los diez años del grupo y presenta momentos de su vida cotidiana y sus reflexiones personales.</p>
-          <a class="btn" href="https://www.disneyplus.com/es-us/browse/entity-eb9a0a90-2e87-4795-9c69-5cee499e890e">Fuente: Disney+</a>
+        <article id="bts-monuments" class="proyecto-item">
+          <img class="proyecto-imagen" src="img/documental.jpg" alt="Imagen promocional de BTS Monuments: Beyond the Star">
+          <div class="proyecto-contenido">
+            <p class="trayectoria-fecha">Producción audiovisual</p>
+            <h3>BTS Monuments: Beyond the Star</h3>
+            <p>Esta docuserie de 2023 recorre los diez años del grupo y presenta momentos de su vida cotidiana y sus reflexiones personales.</p>
+          </div>
         </article>
       </section>
     </main>
