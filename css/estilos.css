@@ -249,6 +249,8 @@ footer {
   display: block;
   width: 100%;
   height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
   margin-top: 1rem;
   border-radius: 0.5rem;
 }
