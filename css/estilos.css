@@ -376,3 +376,189 @@ footer {
   }
 }
 
+
+/* Discografía: álbumes alineados debajo de cada era */
+.discografia-main .trayectoria-timeline {
+  gap: 1.25rem;
+}
+
+.discografia-era {
+  padding: 1.25rem;
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+}
+
+.discografia-era-cabecera {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.discografia-era-cabecera img {
+  display: block;
+  width: 30%;
+  max-width: 220px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.discografia-era-cabecera h3 {
+  margin: 0;
+  color: #f01010;
+  font-family: 'Outfit';
+  font-size: 1.6rem;
+}
+
+.discografia-era-cabecera .trayectoria-fecha {
+  margin: 0 0 0.25rem;
+}
+
+.discografia-era.invertida .discografia-era-cabecera {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+
+.discografia-albumes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.8rem;
+}
+
+.discografia-album {
+  min-width: 0;
+  padding: 1rem;
+  background-color: #f2f2f3;
+  border-top: 4px solid #a5262a;
+  border-radius: 0.6rem;
+}
+
+.discografia-album h4 {
+  margin-bottom: 0.5rem;
+  color: #a5262a;
+  font-family: 'Outfit';
+  font-size: 1.1rem;
+  line-height: 1.25;
+}
+
+.discografia-album p {
+  margin: 0.35rem 0;
+  color: #000000;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.discografia-album a {
+  color: #a5262a;
+  font-weight: 700;
+}
+
+.discografia-hitos {
+  max-width: 1200px;
+  margin: 1.5rem auto 0;
+  padding: 1.5rem;
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+  color: #000000;
+}
+
+.discografia-hitos h2 {
+  color: #a5262a;
+  font-family: 'Outfit';
+}
+
+.discografia-hitos li {
+  margin-left: 1.25rem;
+}
+
+.discografia-indice-titulo {
+  margin-top: 1rem;
+}
+
+.discografia-main .trayectoria-portada .trayectoria-enlaces {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+@media (max-width: 767px) {
+  .discografia-era-cabecera,
+  .discografia-era.invertida .discografia-era-cabecera {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .discografia-era-cabecera img {
+    width: 100%;
+    max-width: none;
+    height: 200px;
+  }
+
+  .discografia-albumes {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Portadas de álbum debajo del título de cada era */
+.discografia-era-cabecera {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #a5262a;
+}
+
+.discografia-era-cabecera img {
+  display: none;
+}
+
+.discografia-era.invertida .discografia-era-cabecera {
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.discografia-album {
+  display: flex;
+  flex-direction: column;
+}
+
+.discografia-album > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  margin-bottom: 0.75rem;
+  border-radius: 0.4rem;
+}
+
+@media (max-width: 767px) {
+  .discografia-era-cabecera,
+  .discografia-era.invertida .discografia-era-cabecera {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Tamaño uniforme para las tarjetas y portadas de todos los álbumes */
+.discografia-albumes {
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  align-items: stretch;
+}
+
+.discografia-album {
+  min-height: 440px;
+  height: 100%;
+}
+
+.discografia-album > img {
+  width: 100%;
+  height: 180px;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
