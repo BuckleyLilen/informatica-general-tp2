@@ -546,8 +546,8 @@ footer {
 }
 
 .discografia-album {
-  min-height: 440px;
-  height: 100%;
+  min-height: 560px;
+  height: 560px;
 }
 
 .discografia-album > img {
@@ -712,4 +712,174 @@ footer {
   bottom: 1rem;
   z-index: 1000;
   box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Acceso para escuchar cada álbum en Spotify */
+.discografia-album .boton-escuchar {
+  display: block;
+  margin-top: 0.5rem;
+  margin-bottom: 0.75rem;
+  color: #fffefe;
+}
+
+.discografia-album .boton-escuchar:hover {
+  color: #f01010;
+}
+
+.discografia-japonesa .enlace-escuchar {
+  display: inline-block;
+  margin-top: 0.35rem;
+}
+/* Mantener ambos botones juntos al pie de las fichas de álbumes */
+.discografia-album .boton-escuchar {
+  margin-top: auto;
+}
+
+.discografia-album .boton-favorito {
+  margin-top: 0;
+}
+/* Inicio con la misma paleta y estructura visual de las páginas internas */
+main.inicio-main {
+  max-width: none;
+  width: 100%;
+  padding: 2rem 1rem;
+  background-color: #4c4b4b;
+}
+
+.inicio-main .inicio-seccion {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #d3c9c9, #757070);
+  color: #000000;
+  text-align: left;
+  border-bottom: 4px solid #f01010;
+  border-radius: 12px;
+}
+
+.inicio-main .inicio-seccion h2 {
+  color: #a5262a;
+  font-family: 'Outfit';
+  font-size: 2.5rem;
+}
+
+.inicio-main .inicio-seccion p {
+  max-width: 38rem;
+  margin: 0.5rem 0;
+  line-height: 1.7;
+}
+
+.inicio-main .inicio-seccion img {
+  width: 100%;
+  max-width: none;
+  height: 260px;
+  margin: 0;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.secciones-principales {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.secciones-principales .card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-height: 210px;
+  padding: 1.25rem;
+  background-color: #dedede;
+  border: 0;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.secciones-principales .card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.18);
+}
+
+.secciones-principales .card h3 {
+  margin-bottom: 0.5rem;
+  color: #a5262a;
+  font-family: 'Outfit';
+  text-align: left;
+}
+
+.secciones-principales .card p {
+  flex: 1;
+  margin-bottom: 1rem;
+  color: #000000;
+  line-height: 1.6;
+}
+
+.secciones-principales .card .btn {
+  align-self: flex-start;
+}
+
+@media (min-width: 600px) {
+  .secciones-principales {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 768px) {
+  .inicio-main .inicio-seccion {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 2rem;
+    padding: 2rem;
+  }
+
+  .inicio-main .inicio-seccion img {
+    height: 360px;
+  }
+}
+
+@media (min-width: 992px) {
+  .secciones-principales {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+/* Presentación original del banner de inicio */
+.inicio-main .inicio-seccion {
+  display: block;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.inicio-main .inicio-seccion h2 {
+  font-size: 2rem;
+}
+
+.inicio-main .inicio-seccion p {
+  max-width: none;
+  text-align: center;
+}
+
+.inicio-main .inicio-seccion img {
+  width: 80%;
+  max-width: 80%;
+  height: auto;
+  margin: 0 auto;
+  object-fit: initial;
+}
+
+@media (min-width: 768px) {
+  .inicio-main .inicio-seccion {
+    padding: 60px 40px;
+  }
+
+  .inicio-main .inicio-seccion h2 {
+    font-size: 2.5rem;
+  }
 }
