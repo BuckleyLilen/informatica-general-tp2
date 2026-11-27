@@ -973,13 +973,7 @@ main.inicio-main {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
-/* Página de proyectos */
-.proyectos-portada {
-  display: block;
-}
-
-
-.proyectos-listado {
+/* Página de proyectos */.proyectos-listado {
   gap: 1.25rem;
 }
 
@@ -1043,14 +1037,6 @@ main.inicio-main {
   .proyecto-imagen {
     height: 260px;
   }
-}
-.proyectos-indice {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  margin-top: 1rem;
-}
-
-.proyecto-contenido .btn {
+}.proyecto-contenido .btn {
   margin-top: 0.5rem;
 }
