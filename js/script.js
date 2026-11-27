@@ -1,4 +1,18 @@
 document.addEventListener('DOMContentLoaded', function () {
+  const formularioContacto = document.getElementById('formulario-contacto');
+  const confirmacionContacto = document.getElementById('contacto-confirmacion');
+
+  if (formularioContacto && confirmacionContacto) {
+    formularioContacto.addEventListener('submit', function (evento) {
+      evento.preventDefault();
+
+      const nombre = document.getElementById('nombre').value.trim();
+      confirmacionContacto.textContent = '¡Gracias, ' + nombre + '! Recibimos tu mensaje en esta página.';
+      confirmacionContacto.hidden = false;
+      formularioContacto.reset();
+      confirmacionContacto.focus();
+    });
+  }
   const botonesFavoritos = document.querySelectorAll('[data-album-favorito]');
   const listaFavoritos = document.getElementById('lista-favoritos');
   const mensajeVacio = document.getElementById('favoritos-vacio');

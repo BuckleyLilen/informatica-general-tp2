@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Viewport-->
 
-  <title>Contacto</title>
+  <title>Contacto - BTS</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link rel="stylesheet" href="css/estilos.css">
@@ -23,7 +23,7 @@
 
 <body>
 
-  <div id="contenedor">
+  <div id="contenedor" class="pagina-trayectoria">
 
     <header>
       <div class="logo">
@@ -40,13 +40,60 @@
           <li><a href="giras.html">Giras</a></li>
           <li><a href="proyectos.html">Proyectos</a></li>
           <li><a href="impacto.html">Impacto</a></li>
-          <li><a href="contacto.html">Contacto</a></li>
+          <li><a href="contacto.html" class="active">Contacto</a></li>
           <li><a href="creditos.html">Créditos</a></li>
         </ul>
       </nav> 
     </header>
 
-  </main>
+    <main class="trayectoria-main contacto-main">
+      <div class="contacto-contenedor">
+        <section class="contacto-presentacion" aria-labelledby="titulo-contacto">
+          <p class="trayectoria-etiqueta">MENSAJES Y SUGERENCIAS</p>
+          <h2 id="titulo-contacto">Nos gustaría leerte</h2>
+          <p>¿Qué canción te trajo hasta acá? ¿Hay algún proyecto de BTS que te gustaría ver en la página? Dejanos tu consulta, comentario o sugerencia.</p>
+          <div class="contacto-detalle">
+            <span aria-hidden="true">♥</span>
+            <p>Un espacio para compartir lo que te inspira de BTS y su arte.</p>
+          </div>
+        </section>
+
+        <section class="contacto-panel" aria-labelledby="titulo-formulario">
+          <h2 id="titulo-formulario">Dejá tu mensaje</h2>
+          <form id="formulario-contacto">
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Tu nombre</label>
+              <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="name" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="correo" class="form-label">Tu correo</label>
+              <input class="form-control" type="email" id="correo" name="correo" autocomplete="email" required>
+            </div>
+
+            <div class="mb-3">
+              <label for="motivo" class="form-label">¿Qué querés compartir?</label>
+              <select class="form-select" id="motivo" name="motivo" required>
+                <option value="" selected disabled>Elegí una opción</option>
+                <option value="consulta">Una consulta</option>
+                <option value="sugerencia">Una sugerencia para la página</option>
+                <option value="opinion">Mi opinión sobre BTS y su arte</option>
+                <option value="otro">Otro mensaje</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <label for="mensaje" class="form-label">Tu mensaje</label>
+              <textarea class="form-control" id="mensaje" name="mensaje" rows="5" minlength="10" required></textarea>
+            </div>
+
+            <button class="btn contacto-enviar" type="submit">Enviar mensaje ♥</button>
+            <p class="contacto-aclaracion">Al enviarlo, aparecerá un agradecimiento en esta página.</p>
+          </form>
+          <p id="contacto-confirmacion" class="contacto-confirmacion" role="status" aria-live="polite" tabindex="-1" hidden></p>
+        </section>
+      </div>
+    </main>
 
     <footer>
       <p>Trabajo Práctico N°2 - Lilén Buckley y Victoria González</p>
@@ -54,5 +101,6 @@
     </footer>
   
     </div>
+  <script src="js/script.js"></script>
 </body>
 </html>
