@@ -1,35 +1,25 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Viewport-->
-
-  <title>Trayectoria</title>
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trayectoria - BTS</title>
   <link rel="stylesheet" href="css/estilos.css">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
-  </head>
-
-  <body>
-      <div id="contenedor">
-
+</head>
+<body>
+  <div id="contenedor" class="pagina-trayectoria">
     <header>
       <div class="logo">
-      <h1>BTS</h1>
+        <h1>BTS</h1>
       </div>
-
       <nav>
         <ul class="nav-menu">
           <li><a href="index.html">Inicio</a></li>
-          <li><a href="trayectoria.html">Trayectoria</a></li>
+          <li><a href="trayectoria.html" class="active">Trayectoria</a></li>
           <li><a href="integrantes.html">Integrantes</a></li>
           <li><a href="discografia.html">Discografía</a></li>
           <li><a href="eras.html">Eras</a></li>
@@ -39,41 +29,74 @@
           <li><a href="contacto.html">Contacto</a></li>
           <li><a href="creditos.html">Créditos</a></li>
         </ul>
-      </nav> 
+      </nav>
     </header>
-    
-    <main>
 
-    <section>
-      <h2>Etapas Clave de su Carrera</h2>
-<!--Agregas el comeback!!!-->
-      <article>
-        <h3>2013-2014: Inicios y la Trilogía de la Escuela</h3>
-        <p>Debutaron el <time datetime="2013-06-13">13 de junio de 2013</time> bajo la agencia Big Hit Entertainment con el sencillo <em>No More Dream</em>. En una industria dominada por grandes corporaciones, BTS se diferenció al escribir sus propias letras abordando la presión académica, las expectativas sociales y la falta de sueños en la juventud surcoreana.</p>
-      </article>
+    <main class="trayectoria-main">
+      <section class="trayectoria-portada">
+        <div class="trayectoria-portada-texto">
+          <p class="trayectoria-etiqueta">2013 — 2026</p>
+          <h2>Una trayectoria en movimiento</h2>
+          <p>Desde sus primeros lanzamientos hasta su regreso como grupo, BTS fue construyendo una propuesta musical y visual que cambió con cada etapa.</p>
+        </div>
+        <img src="img/BTS.jpg" alt="Fotografía grupal de BTS">
+      </section>
 
-      <article>
-        <h3>2015-2017: La Era "The Most Beautiful Moment in Life" y la Transición Internacional</h3>
-        <p>Con la saga <em>HYYH (The Most Beautiful Moment in Life)</em>, el grupo dio un giro sonoro hacia melodías más melancólicas e introspectivas. Canciones como <em>I Need U</em> y <em>Run</em> les otorgaron su primera victoria en programas de música coreanos. En 2017 obtuvieron su primer premio internacional en los Billboard Music Awards, captando la atención de los medios globales.</p>
-      </article>
+      <section class="trayectoria-timeline">
+        <h2>Etapas clave de su carrera</h2>
 
-      <article>
-        <h3>2018-2021: Consolidación Global y Mensaje Social</h3>
-        <p>La era <em>Love Yourself</em> impulsó al grupo a estadios internacionales. Durante este período, BTS presentó la campaña "LOVE MYSELF" junto a UNICEF y dio discursos históricos en la Asamblea General de las Naciones Unidas. Sus sencillos en inglés, <em>Dynamite</em> y <em>Butter</em>, alcanzaron el puesto número 1 en el Billboard Hot 100 y cosecharon nominaciones a los premios Grammy.</p>
-      </article>
+        <article class="trayectoria-etapa">
+          <figure class="trayectoria-foto">
+            <img src="img/debut.png" alt="BTS durante sus primeros años y su etapa de debut">
+          </figure>
+          <div class="trayectoria-contenido">
+            <p class="trayectoria-fecha"><time datetime="2013">2013</time> — <time datetime="2014">2014</time></p>
+            <h3>Inicios y la Trilogía de la Escuela</h3>
+            <p>BTS debutó el 13 de junio de 2013 bajo la agencia Big Hit Entertainment con el sencillo <em>No More Dream</em>. En una industria dominada por grandes corporaciones, el grupo se diferenció al escribir sus propias letras y abordar la presión académica, las expectativas sociales y la falta de sueños en la juventud surcoreana.</p>
+          </div>
+        </article>
 
-      <article>
-        <h3>2022-Presente: Proyectos Solistas y Pausa Grupal</h3>
-        <p>Tras el lanzamiento del álbum recopilatorio <em>Proof</em> en 2022, los integrantes anunciaron una pausa temporal en las actividades grupales para enfocarse en sus carreras individuales y cumplir con el servicio militar obligatorio en Corea del Sur, proyectando el regreso completo del grupo tras finalizar sus compromisos estatales.</p>
-      </article>
-    </section>
+        <article class="trayectoria-etapa invertida">
+          <figure class="trayectoria-foto">
+            <img src="img/era hyyh.jpg" alt="Imagen de BTS durante la era The Most Beautiful Moment in Life">
+          </figure>
+          <div class="trayectoria-contenido">
+            <p class="trayectoria-fecha"><time datetime="2015">2015</time> — <time datetime="2017">2017</time></p>
+            <h3><em>The Most Beautiful Moment in Life</em> y la transición internacional</h3>
+            <p>Con la saga <em>HYYH (The Most Beautiful Moment in Life)</em>, el grupo dio un giro sonoro hacia melodías más melancólicas e introspectivas. Canciones como <em>I Need U</em> y <em>Run</em> les dieron sus primeras victorias en programas musicales coreanos. En 2017, BTS obtuvo su primer premio en los Billboard Music Awards y amplió su presencia internacional.</p>
+          </div>
+        </article>
 
+        <article class="trayectoria-etapa">
+          <figure class="trayectoria-foto">
+            <img src="img/love yourself.jpg" alt="Imagen de BTS durante la era Love Yourself">
+          </figure>
+          <div class="trayectoria-contenido">
+            <p class="trayectoria-fecha"><time datetime="2018">2018</time> — <time datetime="2021">2021</time></p>
+            <h3>Consolidación global y mensaje social</h3>
+            <p>La etapa <em>Love Yourself</em> impulsó al grupo a los estadios internacionales. Durante esos años, BTS presentó la campaña LOVE MYSELF junto a UNICEF y dio discursos en la Asamblea General de las Naciones Unidas. Sus sencillos en inglés, <em>Dynamite</em> y <em>Butter</em>, alcanzaron el primer puesto del Billboard Hot 100 y recibieron nominaciones a los premios Grammy.</p>
+          </div>
+        </article>
+
+        <article class="trayectoria-etapa invertida">
+          <figure class="trayectoria-foto">
+            <img src="img/arirang.png" alt="Imagen de BTS y el álbum ARIRANG">
+          </figure>
+          <div class="trayectoria-contenido">
+            <p class="trayectoria-fecha"><time datetime="2022">2022</time> — <time datetime="2026">2026</time></p>
+            <h3>Proyectos solistas y regreso grupal</h3>
+            <p>Después del álbum recopilatorio <em>Proof</em>, los integrantes desarrollaron proyectos individuales mientras cumplían con el servicio militar obligatorio. En 2026, BTS retomó sus actividades grupales con <em>ARIRANG</em>, su quinto álbum, publicado el 20 de marzo.</p>
+            <p class="trayectoria-fuente">Fuente: <a href="https://weverse.io/bts/notice/33171">aviso oficial de BIGHIT MUSIC en Weverse</a>.</p>
+          </div>
+        </article>
+      </section>
     </main>
 
     <footer>
       <p>Trabajo Práctico N°2 - Lilén Buckley y Victoria González</p>
       <p>Informática General Cátedra Drelichman - Noviembre 2026</p>
     </footer>
-
+  </div>
 </body>
 </html>
+
