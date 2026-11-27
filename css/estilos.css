@@ -1044,3 +1044,13 @@ main.inicio-main {
     height: 260px;
   }
 }
+.proyectos-indice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.proyecto-contenido .btn {
+  margin-top: 0.5rem;
+}
