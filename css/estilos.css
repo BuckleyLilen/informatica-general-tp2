@@ -421,10 +421,9 @@ footer {
   justify-content: space-between;
 }
 
-.discografia-albumes {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 0.8rem;
+.discografia-main .discografia-albumes {
+  display: flex;
+  flex-wrap: wrap;
 }
 
 .discografia-album {
@@ -498,10 +497,6 @@ footer {
     max-width: none;
     height: 200px;
   }
-
-  .discografia-albumes {
-    grid-template-columns: 1fr;
-  }
 }
 
 /* Portadas de álbum debajo del título de cada era */
@@ -547,7 +542,6 @@ footer {
 
 /* Tamaño uniforme para las tarjetas y portadas de todos los álbumes */
 .discografia-albumes {
-  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
   align-items: stretch;
 }
 
