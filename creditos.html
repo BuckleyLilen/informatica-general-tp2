@@ -21,7 +21,7 @@
 
 
 <body>
-  <div id="contenedor">
+  <div id="contenedor" class="pagina-trayectoria">
 
     <header>
       <div class="logo">
@@ -39,25 +39,38 @@
           <li><a href="proyectos.html">Proyectos</a></li>
           <li><a href="impacto.html">Impacto</a></li>
           <li><a href="contacto.html">Contacto</a></li>
-          <li><a href="creditos.html">Créditos</a></li>
+          <li><a href="creditos.html" class="active">Créditos</a></li>
         </ul>
       </nav> 
     </header>
 
-    <main>
+    <main class="trayectoria-main creditos-main">
+      <div class="creditos-contenedor">
+        <p class="trayectoria-etiqueta">TRABAJO PRÁCTICO N.º 2</p>
+        <h2 class="creditos-titulo">Créditos</h2>
 
-      <h2>Integrantes del equipo</h2>
+        <div class="creditos-grid">
+          <section class="creditos-bloque" aria-labelledby="titulo-equipo">
+            <h3 id="titulo-equipo">Equipo de trabajo</h3>
+            <div class="creditos-personas">
+              <article class="creditos-persona">
+                <span class="creditos-identificador" aria-hidden="true">01</span>
+                <h4>Victoria González</h4>
+              </article>
+              <article class="creditos-persona">
+                <span class="creditos-identificador" aria-hidden="true">02</span>
+                <h4>Lilén Buckley</h4>
+              </article>
+            </div>
+          </section>
 
-      <h3>Victoria González</h3>
-
-      <h3>Lilén Buckley</h3>
-
-      <h2>Sobre la materia</h2>
-
-      <p>
-        La materia Informática General pertenece al plan de estudios de la Licenciatura en Artes Multimediales de la Universidad Nacional de las Artes, dentro del departamento de Multimediales.
-        Sus contenidos abarcan los primeros pasos para aprender desarrollo web, utilizando código HTML para estructura, CSS para aplicar estilos Y JAVASCRIPT para funcionalidad. También navegamos las problemáticas y ventajas de las nuevas tecnologías como la inteligencia artificial.
-      </p>
+          <section class="creditos-bloque creditos-materia" aria-labelledby="titulo-materia">
+            <h3 id="titulo-materia">Sobre la materia</h3>
+            <p>Informática General pertenece al plan de estudios de la Licenciatura en Artes Multimediales de la Universidad Nacional de las Artes, dentro del Departamento de Multimediales.</p>
+            <p>Durante la cursada aprendemos los primeros pasos del desarrollo web: HTML para estructurar, CSS para aplicar estilos y JavaScript para sumar funcionalidad. También trabajamos sobre las problemáticas y ventajas de las nuevas tecnologías, como la inteligencia artificial.</p>
+          </section>
+        </div>
+      </div>
     </main>
 
     <footer>
