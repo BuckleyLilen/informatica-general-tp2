@@ -883,3 +883,93 @@ main.inicio-main {
     font-size: 2.5rem;
   }
 }
+/* Recorrido inicial y accesos destacados */
+.inicio-ruta,
+.secciones-secundarias {
+  max-width: 1200px;
+  margin: 0 auto 2rem;
+}
+
+.inicio-ruta-cabecera,
+.secciones-secundarias-cabecera {
+  margin-bottom: 1rem;
+  color: #f2f2f3;
+  text-align: center;
+}
+
+.inicio-ruta-cabecera h2,
+.secciones-secundarias-cabecera h2 {
+  color: #f2f2f3;
+  font-family: 'Outfit';
+}
+
+.inicio-ruta-cabecera p:last-child,
+.secciones-secundarias-cabecera p {
+  margin-bottom: 0;
+}
+
+.inicio-destacados {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.inicio-tarjeta-destacada {
+  overflow: hidden;
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+}
+
+.inicio-tarjeta-destacada img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  max-width: none;
+  margin: 0;
+  object-fit: cover;
+}
+
+.inicio-tarjeta-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  color: #000000;
+}
+
+.inicio-tarjeta-texto h3 {
+  margin: 0;
+  color: #a5262a;
+  font-family: 'Outfit';
+}
+
+.inicio-tarjeta-texto p {
+  flex: 1;
+  margin: 0 0 0.5rem;
+}
+
+.inicio-tarjeta-texto .btn {
+  align-self: flex-start;
+}
+
+.secciones-secundarias .secciones-principales {
+  margin-top: 1rem;
+}
+
+.secciones-secundarias .card {
+  min-height: 180px;
+}
+
+@media (min-width: 600px) {
+  .inicio-destacados {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 992px) {
+  .inicio-destacados {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
