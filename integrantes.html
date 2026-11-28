@@ -10,6 +10,9 @@
    <!--LINK A BOOTSTRAP-->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
+  <!--LINK A GLIGHTBOX-->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+
   <link rel="stylesheet" href="css/estilos.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -45,51 +48,177 @@
       </nav> 
     </header>
     
-    <main class="container my-5">
-  <section>
-    <h2>Integrantes del Colectivo</h2>
-    <p>Conocé en profundidad las trayectorias individuales...</p>
+<main class="trayectoria-main integrantes-main">
 
-    <!-- 1. CREAMOS LA FILA QUE CONTIENE A LAS TARJETAS -->
-    <div class="row g-4">
-
-      <!-- TARJETA 1 (RM): En celular ocupa todo (12), en tablet la mitad (6), en compu un tercio (4) -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <article class="card h-100 p-3">
-          <h3>RM (Kim Nam-joon)</h3>
-          <p class="rol">Líder, Rapero Principal y Productor</p>
-          <p>Kim Nam-joon es el pilar intelectual y lingüístico de BTS...</p>
-        </article>
+    <section class="trayectoria-portada">
+      <div>
+        <p class="trayectoria-etiqueta">FORMACIÓN OFICIAL</p>
+        <h2>Los Siete Integrantes</h2>
+        <p>Desde su debut en 2013, BTS está conformado por cuatro vocalistas y tres raperos que participan activamente en la composición, producción y dirección conceptual de su obra.</p>
+        <p><strong>Hacé clic sobre cada retrato</strong> para ampliar la fotografía en pantalla completa y descubrir curiosidades sobre cada uno.</p>
       </div>
+      <img src="img/debut.jpg" alt="BTS en su época debut">
+    </section>
 
-      <!-- TARJETA 2 (Jin) -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <article class="card h-100 p-3">
-          <h3>Jin (Kim Seok-jin)</h3>
-          <p class="rol">Vocalista y Artes Escénicas</p>
-          <p>Kim Seok-jin aporta al septeto una valiosa formación...</p>
-        </article>
+    <!-- Galería Interactiva -->
+    <section class="integrantes-contenedor" aria-label="Galería interactiva de integrantes">
+      <h2 class="integrantes-subtitulo">Galería de Perfiles</h2>
+
+      <div class="row g-4">
+
+        <!-- 1. RM -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="integrante-card">
+            <a href="img/namjoon.jpg" 
+               class="glightbox" 
+               data-gallery="bts-miembros"
+               data-title="RM (Kim Namjoon)" 
+               data-description="Líder y rapero principal. Nacido el 12 de septiembre de 1994. Principal letrista y compositor del grupo, reconocido por su enfoque filosófico y literario, y por sus álbumes solistas Indigo y Right Place, Wrong Person.">
+              <figure class="integrante-figura">
+                <img src="img/namjoon.jpg" alt="Retrato de RM">
+                <figcaption>
+                  <span class="integrante-rol">Líder · Rapero</span>
+                  <h3>RM</h3>
+                  <p class="integrante-nombre-real">Kim Namjoon</p>
+                </figcaption>
+              </figure>
+            </a>
+          </article>
+        </div>
+
+        <!-- 2. Jin -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="integrante-card">
+            <a href="img/jin.jpg" 
+               class="glightbox" 
+               data-gallery="bts-miembros"
+               data-title="Jin (Kim Seokjin)" 
+               data-description="Vocalista y visual. Nacido el 4 de diciembre de 1992. Destaca por su timbre lírico y baladas emotivas como Epiphany, Awake y The Astronaut.">
+              <figure class="integrante-figura">
+                <img src="img/jin.jpg" alt="Retrato de Jin">
+                <figcaption>
+                  <span class="integrante-rol">Vocalista</span>
+                  <h3>Jin</h3>
+                  <p class="integrante-nombre-real">Kim Seokjin</p>
+                </figcaption>
+              </figure>
+            </a>
+          </article>
+        </div>
+
+        <!-- 3. Suga -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="integrante-card">
+            <a href="img/suga.jpg" 
+               class="glightbox" 
+               data-gallery="bts-miembros"
+               data-title="Suga (Min Yoongi)" 
+               data-description="Rapero y productor musical. Nacido el 9 de marzo de 1993. También conocido bajo su alter ego Agust D, explora la salud mental y la crítica social a través de una producción cruda y cinematográfica.">
+              <figure class="integrante-figura">
+                <img src="img/suga.jpg" alt="Retrato de Suga">
+                <figcaption>
+                  <span class="integrante-rol">Rapero · Productor</span>
+                  <h3>Suga</h3>
+                  <p class="integrante-nombre-real">Min Yoongi</p>
+                </figcaption>
+              </figure>
+            </a>
+          </article>
+        </div>
+
+        <!-- 4. J-Hope -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="integrante-card">
+            <a href="img/jhope.jpg" 
+               class="glightbox" 
+               data-gallery="bts-miembros"
+               data-title="J-Hope (Jung Hoseok)" 
+               data-description="Rapero, bailarín principal y coreógrafo. Nacido el 18 de febrero de 1994. Referente del street dance y director escénico de las presentaciones en vivo del grupo, con proyectos solistas como Jack In The Box.">
+              <figure class="integrante-figura">
+                <img src="img/jhope.jpg" alt="Retrato de J-Hope">
+                <figcaption>
+                  <span class="integrante-rol">Rapero · Bailarín</span>
+                  <h3>J-Hope</h3>
+                  <p class="integrante-nombre-real">Jung Hoseok</p>
+                </figcaption>
+              </figure>
+            </a>
+          </article>
+        </div>
+
+        <!-- 5. Jimin -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="integrante-card">
+            <a href="img/jimin.jpg" 
+               class="glightbox" 
+               data-gallery="bts-miembros"
+               data-title="Jimin (Park Jimin)" 
+               data-description="Vocalista principal y bailarín. Nacido el 13 de octubre de 1995. Con formación en danza contemporánea, fusiona movimientos expresivos con registros vocales agudos en obras como Lie, Serendipity y FACE.">
+              <figure class="integrante-figura">
+                <img src="img/jimin.jpg" alt="Retrato de Jimin">
+                <figcaption>
+                  <span class="integrante-rol">Vocalista · Bailarín</span>
+                  <h3>Jimin</h3>
+                  <p class="integrante-nombre-real">Park Jimin</p>
+                </figcaption>
+              </figure>
+            </a>
+          </article>
+        </div>
+
+        <!-- 6. V -->
+        <div class="col-12 col-sm-6 col-lg-4">
+          <article class="integrante-card">
+            <a href="img/tae.jpg" 
+               class="glightbox" 
+               data-gallery="bts-miembros"
+               data-title="V (Kim Taehyung)" 
+               data-description="Vocalista. Nacido el 30 de diciembre de 1995. Reconocido por su registro de barítono profundo y su estética influenciada por el jazz, el soul y el cine clásico, plasmada en su álbum Layover.">
+              <figure class="integrante-figura">
+                <img src="img/tae.jpg" alt="Retrato de V">
+                <figcaption>
+                  <span class="integrante-rol">Vocalista</span>
+                  <h3>V</h3>
+                  <p class="integrante-nombre-real">Kim Taehyung</p>
+                </figcaption>
+              </figure>
+            </a>
+          </article>
+        </div>
+
+        <!-- 7. Jungkook -->
+        <div class="col-12 col-sm-6 col-lg-4 mx-auto">
+          <article class="integrante-card">
+            <a href="img/jungkook.jpg" 
+               class="glightbox" 
+               data-gallery="bts-miembros"
+               data-title="Jungkook (Jeon Jungkook)" 
+               data-description="Vocalista principal, bailarín y miembro menor (maknae). Nacido el 1 de septiembre de 1997. Destaca por su versatilidad pop y R&B, consolidada en su álbum debut solista GOLDEN.">
+              <figure class="integrante-figura">
+                <img src="img/jungkook.jpg" alt="Retrato de Jungkook">
+                <figcaption>
+                  <span class="integrante-rol">Vocalista Principal</span>
+                  <h3>Jungkook</h3>
+                  <p class="integrante-nombre-real">Jeon Jungkook</p>
+                </figcaption>
+              </figure>
+            </a>
+          </article>
+        </div>
+
       </div>
+    </section>
 
-      <!-- TARJETA 3 (SUGA) -->
-      <div class="col-12 col-md-6 col-lg-4">
-        <article class="card h-100 p-3">
-          <h3>SUGA (Min Yoon-gi)</h3>
-          <p class="rol">Rapero, Compositor y Productor</p>
-          <p>Min Yoon-gi comenzó su carrera artística a temprana edad...</p>
-        </article>
-      </div>
-
-      <!-- (Acá abajo repetirías la misma estructura col-12 col-md-6 col-lg-4 para los demás integrantes) -->
-
-    </div>
-  </section>
-</main>
+  </main>
 
     <footer>
       <p>Trabajo Práctico N°2 - Lilén Buckley y Victoria González</p>
       <p>Informática General Cátedra Drelichman - Noviembre 2026</p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="js/galeria.js"></script>
 
   </div>
 </body>

@@ -168,9 +168,8 @@ footer {
 }
 
 
-/* ==========================================
-   2. MEDIA QUERY (Desktop / Pantallas grandes)
-   ========================================== */
+/* ======================= MEDIA QUERIES =========================== */
+
 
 @media (min-width: 768px) {
   
@@ -205,7 +204,8 @@ footer {
     gap: 20px;
   }
 }
-/* Página de trayectoria */
+/* ======================= PÁGINA DE TRAYECTORIA =========================== */
+
 .pagina-trayectoria {
   min-height: 100vh;
   display: flex;
@@ -379,7 +379,9 @@ footer {
 }
 
 
-/* Discografía: álbumes alineados debajo de cada era */
+/* ======================= DISCOGRAFÍA =========================== */
+/*álbumes alineados debajo de cada era*/
+
 .discografia-main .trayectoria-timeline {
   gap: 1.25rem;
 }
@@ -1278,3 +1280,111 @@ main.inicio-main {
 }
 
 
+/* ======================= PÁGINA DE INTEGRANTES (galería interactiva) =========================== */
+
+.integrantes-contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.integrantes-subtitulo {
+  color: #f2f2f3;
+  font-family: 'Outfit';
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.integrante-card {
+  height: 100%;
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.integrante-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+.integrante-card a {
+  display: block;
+  height: 100%;
+  text-decoration: none;
+  color: inherit;
+}
+
+.integrante-figura {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.integrante-figura img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: top; /* Evita que se corten las cabezas*/
+  display: block;
+  transition: filter 0.3s ease;
+}
+
+.integrante-card:hover .integrante-figura img {
+  filter: brightness(1.06);
+}
+
+.integrante-figura figcaption {
+  padding: 1.25rem;
+  background-color: #dedede;
+  flex: 1;
+}
+
+.integrante-rol {
+  display: inline-block;
+  color: #a5262a;
+  font-family: 'Outfit';
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+}
+
+.integrante-figura h3 {
+  margin: 0;
+  color: #f01010;
+  font-family: 'Outfit';
+  font-size: 1.6rem;
+}
+
+.integrante-nombre-real {
+  margin: 0.2rem 0 0;
+  color: #202020;
+  font-size: 0.95rem;
+}
+
+/* Personalización del modal de GLightbox a la paleta del sitio */
+.gslide-description {
+  background-color: #171717 !important;
+  border-top: 3px solid #f01010;
+}
+
+.gslide-title {
+  color: #f01010 !important;
+  font-family: 'Outfit', sans-serif !important;
+  font-size: 1.4rem !important;
+}
+
+.gslide-desc {
+  color: #f2f2f3 !important;
+  font-family: 'Lato', sans-serif !important;
+  line-height: 1.6 !important;
+}
+
+@media (min-width: 768px) {
+  .integrante-figura img {
+    height: 360px;
+  }
+}
