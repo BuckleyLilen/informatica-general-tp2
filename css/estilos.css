@@ -1505,3 +1505,227 @@ main.inicio-main {
 
 /* ======================= PÁGINA GIRAS =========================== */
 
+.giras-listado {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.giras-listado > h2 {
+  color: #f2f2f3;
+  font-family: 'Outfit';
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.gira-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+}
+
+
+.gira-foto {
+  margin: 0;
+}
+
+.gira-foto img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 0.6rem;
+}
+
+.gira-contenido h3 {
+  color: #f01010;
+  font-family: 'Outfit';
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.gira-contenido p:not(.trayectoria-fecha) {
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 0.85rem;
+}
+
+/* Línea roja decorativa para los datos */
+.gira-datos {
+  border-left: 3px solid #a5262a;
+  padding-left: 0.85rem;
+  margin: 0;
+}
+
+.gira-datos dt {
+  color: #a5262a;
+  font-family: 'Outfit';
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: 0.4rem;
+}
+
+.gira-datos dt:first-child {
+  margin-top: 0;
+}
+
+.gira-datos dd {
+  color: #202020;
+  margin-left: 0;
+  font-size: 0.9rem;
+}
+
+/* Impacto */
+.giras-impacto {
+  max-width: 1200px;
+  margin: 2rem auto 0;
+  padding: 1.5rem;
+  background-color: #171717;
+  color: #f2f2f3;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+}
+
+.giras-impacto h2 {
+  color: #f01010;
+  font-family: 'Outfit';
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.giras-impacto p {
+  margin: 0;
+  line-height: 1.65;
+}
+
+/* En escritorio: foto a un costado y texto al otro */
+@media (min-width: 768px) {
+  .gira-card {
+    flex-direction: row;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.75rem;
+  }
+
+  /* Alterna la foto a la derecha en las tarjetas pares */
+  .gira-card:nth-of-type(even) {
+    flex-direction: row-reverse;
+  }
+
+  .gira-foto {
+    width: 48%;
+  }
+
+  .gira-foto img {
+    height: 340px; 
+  }
+
+  .gira-contenido {
+    flex: 1;
+  }
+
+}
+
+/* ======================= PÁGINA IMPACTO =========================== */
+
+.impacto-seccion {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.impacto-seccion > h2 {
+  color: #f2f2f3;
+  font-family: 'Outfit';
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.impacto-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.impacto-card {
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.impacto-foto {
+  margin: 0;
+}
+
+.impacto-foto img {
+  display: block;
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.impacto-contenido {
+  padding: 1.5rem;
+  flex: 1;
+}
+
+.impacto-contenido h3 {
+  color: #f01010;
+  font-family: 'Outfit';
+  font-size: 1.5rem;
+  margin: 0.25rem 0 0.75rem;
+}
+
+.impacto-contenido p:not(.trayectoria-etiqueta) {   /*A revisar*/
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.impacto-datos {
+  border-left: 3px solid #a5262a;
+  padding-left: 0.85rem;
+  margin: 0;
+}
+
+.impacto-datos dt {
+  color: #a5262a;
+  font-family: 'Outfit';
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.impacto-datos dt:first-child {
+  margin-top: 0;
+}
+
+.impacto-datos dd {
+  color: #202020;
+  margin-left: 0;
+  font-size: 0.92rem;
+}
+
+/* En la compu deberían ir ambas tarjetas al lado */
+@media (min-width: 768px) {
+  .impacto-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .impacto-foto img {
+    height: 260px;
+  }
+
+  .impacto-contenido {
+    padding: 1.75rem;
+  }
+}
