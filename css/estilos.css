@@ -1391,3 +1391,95 @@ main.inicio-main {
 
 /* ======================= PÁGINA ERAS =========================== */
 
+/* Contenedor general de las tarjetas */
+.eras-seccion {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.eras-seccion > h2 {
+  color: #f2f2f3;
+  font-family: 'Outfit';
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+/*Cada tarjeta con su borde*/
+.era-card {
+  background-color: #dedede;
+  border-left: 4px solid #f01010;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  color: #000000;
+}
+
+.era-card h3 {
+  color: #f01010;
+  font-family: 'Outfit';
+  font-size: 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.era-card p {
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 0.75rem;
+}
+
+/* Estética de la lista */
+.era-datos {
+  background-color: #f2f2f3;
+  border-top: 3px solid #a5262a;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+.era-datos dt {
+  color: #a5262a;
+  font-family: 'Outfit';
+  font-weight: 700;
+  margin-top: 0.5rem;
+}
+
+.era-datos dt:first-child {
+  margin-top: 0;
+}
+
+.era-datos dd {
+  color: #202020;
+  margin-left: 0;
+  margin-top: 0.2rem;
+}
+
+/* tira de 4 imagenes chiquitas en fila */
+.tira-fotos {
+  display: flex;
+  gap: 10px;
+  margin-top: 1rem;
+}
+
+.tira-fotos img {
+  width: 25%;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* ajuste para compu */
+@media (min-width: 768px) {
+  .era-card {
+    padding: 2rem;
+  }
+
+  .era-card h3 {
+    font-size: 1.75rem;
+  }
+
+  .tira-fotos img {
+    height: 150px;
+  }
+}
