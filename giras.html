@@ -44,36 +44,131 @@
       </nav> 
     </header>
 
-    <main>
+<main class="trayectoria-main giras-main" id="inicio-giras">
 
-    <section>
-      <h2>Principales Tours y Eventos</h2>
+      <section class="trayectoria-portada">
+        <div>
+          <p class="trayectoria-etiqueta">ESCENARIO EN VIVO</p>
+          <h2>Giras Mundiales</h2>
+          <p>Desde teatros íntimos en 2014 hasta los estadios más emblemáticos del mundo, los conciertos de BTS redefinieron la puesta en escena del pop contemporáneo a través de coreografías de alta exigencia, narrativas visuales y conexión directa con el público.</p>
+        </div>
 
-      <article>
-        <h3>The Red Bullet Tour (2014–2015)</h3>
-        <p>La primera gira del grupo recorrió recintos cerrados y teatros en Asia, Sudamérica y Estados Unidos. Sirvió para afianzar una base de seguidores firme y poner a prueba la energía escénica del septeto en vivo.</p>
-      </article>
+        <img src="img/tour.jpg" alt="Estadio iluminado por el público durante una gira mundial de BTS">
+      </section>
 
-      <article>
-        <h3>The Wings Tour (2017)</h3>
-        <p>Marcaró el salto del grupo a arenas de gran capacidad en América, Asia y Oceanía. Con 40 fechas agotadas, consolidó el crecimiento del septeto fuera de Corea del Sur y mostró producciones escénicas más complejas.</p>
-      </article>
+      <!-- Listado de Giras -->
+      <section class="giras-listado" aria-label="Principales tours y eventos">
+        <h2>Principales Tours y Eventos</h2>
 
-      <article>
-        <h3>Love Yourself World Tour &amp; Extension "Speak Yourself" (2018–2019)</h3>
-        <p>Su primera gran gira de estadios. Incluyó hitos como convertirse en el primer artista surcoreano en encabezar un concierto en un estadio de EE. UU. (Citi Field) y llenar recintos icónicos como el estadio de Wembley en Londres y el Rose Bowl en Los Ángeles.</p>
-      </article>
+        <!-- Tour 1: The Red Bullet -->
+        <article class="gira-card" id="tour-red-bullet">
+          <figure class="gira-foto">
+            <img src="img/tour1.jpg" alt="BTS en vivo durante The Red Bullet Tour">
+          </figure>
 
-      <article>
-        <h3>Permission to Dance On Stage (2021–2022)</h3>
-        <p>Serie de conciertos realizados tras la pausa de eventos masivos por la pandemia. Combinó transmisiones híbridas en línea con fechas presenciales masivas en estadios de Los Ángeles, Las Vegas y Seúl.</p>
-      </article>
-    </section>
+          <div class="gira-contenido">
+            <p class="trayectoria-fecha"><time datetime="2014">2014</time> – <time datetime="2015">2015</time></p>
+            <h3>The Red Bullet Tour</h3>
+            <p>La primera gira internacional del grupo recorrió recintos cerrados, clubes y teatros en Asia, Sudamérica y Estados Unidos. Sirvió para afianzar una base de seguidores firme fuera de Corea y poner a prueba la energía escénica del septeto en vivo.</p>
 
-    <section>
-      <h2>Impacto de sus Presentaciones en Vivo</h2>
-      <p>Los espectáculos de BTS se caracterizan por una logística de alta producción que combina complejas rutinas de baile, uso avanzado de pirotecnia, pantallas LED interactivas y sincronicidad con los dispositivos de luz (Army Bombs) del público en todo el estadio.</p>
-    </section>
+            <dl class="gira-datos">
+              <dt>Escala</dt>
+              <dd>Teatros y salas de conciertos (22 fechas en 13 países).</dd>
+              <dt>Hito clave</dt>
+              <dd>Primer encuentro presencial con el público latinoamericano en Brasil y Chile.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Tour 2: The Wings Tour -->
+        <article class="gira-card" id="tour-wings">
+          <figure class="gira-foto">
+            <img src="img/tour2.jpg" alt="Escenografía de The Wings Tour en 2017">
+          </figure>
+
+          <div class="gira-contenido">
+            <p class="trayectoria-fecha"><time datetime="2017">2017</time></p>
+            <h3>The Wings Tour</h3>
+            <p>Marcó el salto del grupo a arenas de gran capacidad en América, Asia y Oceanía. Con 40 fechas agotadas, consolidó el crecimiento internacional del septeto y presentó producciones escénicas más complejas con escenarios individuales para cada integrante.</p>
+
+            <dl class="gira-datos">
+              <dt>Escala</dt>
+              <dd>Arenas cubiertas (40 conciertos, más de 550.000 espectadores).</dd>
+              <dt>Hito clave</dt>
+              <dd>Cierre multitudinario en el Gocheok Sky Dome de Seúl.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Tour 3: Love Yourself / Speak Yourself -->
+        <article class="gira-card" id="tour-love-yourself">
+          <figure class="gira-foto">
+            <img src="img/tour3.jpg" alt="Concierto de BTS en el estadio de Wembley durante Speak Yourself">
+          </figure>
+
+          <div class="gira-contenido">
+            <p class="trayectoria-fecha"><time datetime="2018">2018</time> – <time datetime="2019">2019</time></p>
+            <h3>Love Yourself World Tour &amp; Extension "Speak Yourself"</h3>
+            <p>Su primera gran gira mundial de estadios. Incluyó hitos históricos como convertirse en el primer artista surcoreano en encabezar un concierto en un estadio de Estados Unidos (Citi Field) y agotar recintos icónicos como el estadio de Wembley en Londres y el Rose Bowl en Los Ángeles.</p>
+
+            <dl class="gira-datos">
+              <dt>Escala</dt>
+              <dd>Estadios internacionales (62 fechas y más de 2 millones de asistentes).</dd>
+              <dt>Hito clave</dt>
+              <dd>Primer grupo coreano en agotar entradas en el estadio de Wembley.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Tour 4: Permission to Dance On Stage -->
+        <article class="gira-card" id="tour-ptd">
+          <figure class="gira-foto">
+            <img src="img/tour4.jpg" alt="Puesta escénica de Permission to Dance On Stage">
+          </figure>
+
+          <div class="gira-contenido">
+            <p class="trayectoria-fecha"><time datetime="2021">2021</time> – <time datetime="2022">2022</time></p>
+            <h3>Permission to Dance On Stage</h3>
+            <p>Serie de conciertos realizados tras la pausa de eventos masivos por la pandemia. Combinó transmisiones híbridas en vivo en alta definición con residencias presenciales masivas en estadios de Los Ángeles, Las Vegas y Seúl.</p>
+
+            <dl class="gira-datos">
+              <dt>Formato</dt>
+              <dd>Residencias de estadios + transmisión global en cines y streaming.</dd>
+              <dt>Hito clave</dt>
+              <dd>Cuatro noches agotadas en el SoFi Stadium de Los Ángeles y en el Allegiant Stadium de Las Vegas.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <!-- Tour 5: ARIRANG World Tour (2026) -->
+        <article class="gira-card gira-destacada" id="tour-arirang">
+          <figure class="gira-foto">
+            <img src="img/tour5.jpg" alt="Escenario del regreso mundial de BTS en la gira ARIRANG 2026">
+          </figure>
+
+          <div class="gira-contenido">
+            <p class="trayectoria-fecha"><time datetime="2026">2026</time> · GIRA ACTUAL</p>
+            <h3>ARIRANG World Tour</h3>
+            <p>La gira mundial que celebra el reencuentro de los siete integrantes tras completar el servicio militar obligatorio y acompañar el lanzamiento del álbum <em>ARIRANG</em>. El espectáculo propone un recorrido retrospectivo por toda su discografía junto con las nuevas composiciones, integrando instrumentos tradicionales coreanos con una puesta de estadios de última generación.</p>
+
+            <dl class="gira-datos">
+              <dt>Escala</dt>
+              <dd>Gira global de estadios en Asia, América y Europa.</dd>
+              <dt>Propuesta escénica</dt>
+              <dd>Reencuentro completo del septeto con arreglos en vivo y un diseño visual inspirado en la herencia cultural coreana.</dd>
+            </dl>
+          </div>
+        </article>
+
+      </section>
+
+      <!-- Sección de Impacto en Vivo -->
+      <aside class="giras-impacto" aria-label="Impacto de las presentaciones en vivo">
+        <h2>Impacto de sus Presentaciones en Vivo</h2>
+        <p>Los espectáculos de BTS se caracterizan por una logística de alta producción que combina complejas rutinas de baile sin pistas de respaldo vocal pregrabadas, uso avanzado de pirotecnia, pantallas LED envolventes y sincronicidad inalámbrica con los dispositivos de luz (<em>Army Bombs</em>) del público, transformando cada estadio en un lienzo luminoso colectivo.</p>
+      </aside>
+
+      <a href="#inicio-giras" class="btn discografia-volver-arriba">Volver arriba</a>
 
     </main>
 
