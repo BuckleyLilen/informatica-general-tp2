@@ -8,7 +8,7 @@
   <title>Giras - BTS</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/estilos.css?v=2">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,13 +23,17 @@
       
     <div id="contenedor">
 
-    <header>
+    <header id="arriba">
       <div class="logo">
       <h1>BTS</h1>
       </div>
 
-      <nav>
-        <ul class="nav-menu">
+      <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+        <button class="navbar-toggler menu-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="nav-menu navbar-nav">
           <li><a href="index.html">Inicio</a></li>
           <li><a href="trayectoria.html">Trayectoria</a></li>
           <li><a href="integrantes.html">Integrantes</a></li>
@@ -40,7 +44,8 @@
           <li><a href="impacto.html">Impacto</a></li>
           <li><a href="contacto.html">Contacto</a></li>
           <li><a href="creditos.html">Créditos</a></li>
-        </ul>
+          </ul>
+        </div>
       </nav> 
     </header>
 
@@ -168,7 +173,7 @@
         <p>Los espectáculos de BTS se caracterizan por una logística de alta producción que combina complejas rutinas de baile sin pistas de respaldo vocal pregrabadas, uso avanzado de pirotecnia, pantallas LED envolventes y sincronicidad inalámbrica con los dispositivos de luz (<em>Army Bombs</em>) del público, transformando cada estadio en un lienzo luminoso colectivo.</p>
       </aside>
 
-      <a href="#inicio-giras" class="btn discografia-volver-arriba">Volver arriba</a>
+      <a class="btn boton-volver-arriba" href="#arriba" aria-label="Volver al inicio de la página">Volver arriba ↑</a>
 
     </main>
 
@@ -176,5 +181,6 @@
       <p>Trabajo Práctico N°2 - Lilén Buckley y Victoria González</p>
       <p>Informática General Cátedra Drelichman - Noviembre 2026</p>
     </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

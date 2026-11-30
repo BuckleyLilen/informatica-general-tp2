@@ -38,18 +38,19 @@ header {
 .nav-menu {
   list-style: none;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   justify-content: center;
-  gap: 1rem;
+  gap: 0.25rem;
   margin-top: 0.5rem;
 }
 
 .nav-menu li a {
+  display: block;
   color: #d1d5db;
   text-decoration: none;
   font-size: 1rem;
   font-weight: bolder;
-  padding: 1rem;
+  padding: 0.65rem 1rem;
   border-radius: 1rem;
   transition: background 0.3s, color 0.3s; /*Efecto para que la visualización del color sea transitorio y no de golpe*/
 }
@@ -57,6 +58,20 @@ header {
 .nav-menu li a:hover, 
 .nav-menu li a.active {
   color: #f01010;
+}
+
+.menu-hamburguesa {
+  border: 1px solid #d1d5db;
+  padding: 0.45rem 0.7rem;
+  margin: 0.25rem auto 0;
+}
+
+.menu-hamburguesa .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.navbar-collapse {
+  flex-basis: 100%;
 }
 
 
@@ -184,9 +199,17 @@ footer {
     margin-bottom: 0;
   }
 
-  .nav-menu {
-    justify-content: flex-end;
-    gap: 12px;
+  header nav {
+    flex: 0 1 auto;
+  }
+
+  .navbar-collapse {
+    flex-grow: 0;
+    flex-basis: auto;
+  }
+
+  .menu-hamburguesa {
+    margin: 0;
   }
 
   .inicio-seccion {
@@ -203,6 +226,21 @@ footer {
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
   }
+}
+
+@media (min-width: 992px) {
+  .nav-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 0;
+  }
+
+  .nav-menu li a {
+    padding: 1rem;
+  }
+
 }
 /* ======================= PÁGINA DE TRAYECTORIA =========================== */
 
@@ -710,7 +748,7 @@ footer {
 }
 
 /* Acceso fijo para volver al menú superior de Discografía */
-.discografia-volver-arriba {
+.boton-volver-arriba {
   position: fixed;
   right: 1rem;
   bottom: 1rem;
@@ -878,9 +916,53 @@ main.inicio-main {
   object-fit: initial;
 }
 
+.inicio-audio {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  color: #000000;
+  background: linear-gradient(135deg, #d3c9c9, #757070);
+  border-bottom: 4px solid #f01010;
+  border-radius: 12px;
+}
+
+.inicio-audio-cabecera {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.inicio-audio-cabecera h2 {
+  color: #a5262a;
+  font-family: 'Outfit';
+}
+
+.inicio-audio-cabecera p:last-child {
+  margin-bottom: 0;
+}
+
+.inicio-audio-reproductor {
+  display: block;
+  border: 0;
+  border-radius: 12px;
+}
+
+.inicio-audio-enlace {
+  margin: 0.75rem 0 0;
+  text-align: center;
+}
+
+.inicio-audio-enlace a {
+  color: #7d1d22;
+  font-weight: 700;
+}
+
 @media (min-width: 768px) {
   .inicio-main .inicio-seccion {
     padding: 60px 40px;
+  }
+
+  .inicio-audio {
+    padding: 2rem;
   }
 
   .inicio-main .inicio-seccion h2 {
@@ -1467,6 +1549,19 @@ main.inicio-main {
   height: 110px;
   object-fit: cover;
   border-radius: 0.5rem;
+}
+
+@media (max-width: 767px) {
+  .tira-fotos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem;
+  }
+
+  .tira-fotos img {
+    width: 100%;
+    height: clamp(120px, 38vw, 180px);
+  }
 }
 
 /* En la compu se ve la ficha al costado del texto */

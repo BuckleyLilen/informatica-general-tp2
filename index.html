@@ -8,7 +8,7 @@
   <title>Inicio - BTS</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/estilos.css?v=2">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,13 +22,17 @@
 <body>
   <div id="contenedor">
 
-    <header>
+    <header id="arriba">
       <div class="logo">
       <h1>BTS</h1>
       </div>
 
-      <nav>
-        <ul class="nav-menu">
+      <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+        <button class="navbar-toggler menu-hamburguesa" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="nav-menu navbar-nav">
           <li><a href="index.html" class="active">Inicio</a></li>
           <li><a href="trayectoria.html">Trayectoria</a></li>
           <li><a href="integrantes.html">Integrantes</a></li>
@@ -39,7 +43,8 @@
           <li><a href="impacto.html">Impacto</a></li>
           <li><a href="contacto.html">Contacto</a></li>
           <li><a href="creditos.html">Créditos</a></li>
-        </ul>
+          </ul>
+        </div>
       </nav> 
     </header>
 
@@ -87,6 +92,24 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <section class="inicio-audio" aria-labelledby="titulo-audio-inicio">
+      <div class="inicio-audio-cabecera">
+        <p class="trayectoria-etiqueta">ÚLTIMO LANZAMIENTO</p>
+        <h2 id="titulo-audio-inicio">“Come Over”</h2>
+        <p>Esta es la última canción que sacó BTS. Escuchala desde Spotify.</p>
+      </div>
+      <iframe
+        class="inicio-audio-reproductor"
+        src="https://open.spotify.com/embed/track/6uvw8GFIqdqaJ4Nr3kN8Rs?utm_source=generator"
+        title="Reproductor de Spotify: Come Over de BTS"
+        width="100%"
+        height="152"
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <p class="inicio-audio-enlace">También podés <a href="https://open.spotify.com/track/6uvw8GFIqdqaJ4Nr3kN8Rs" target="_blank" rel="noopener noreferrer">abrir la canción en Spotify</a>.</p>
     </section>
 
     <section class="secciones-secundarias" aria-labelledby="titulo-otras-secciones">
@@ -142,5 +165,7 @@
 
   </div>
   
+<a class="btn boton-volver-arriba" href="#arriba" aria-label="Volver al inicio de la página">Volver arriba ↑</a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>
