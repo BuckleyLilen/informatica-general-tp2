@@ -45,3 +45,5 @@ FUNCIONALIDADES PRINCIPALES
 USO DE INTELIGENCIA ARTIFICIAL
 Se utilizaron herramientas de Inteligencia Artificial como apoyo para planificar contenidos, resolver dudas de HTML, CSS y JavaScript, y revisar algunas propuestas de diseño y código. El equipo evaluó y adaptó las sugerencias antes de incorporarlas, y verificó los cambios en el sitio.
 
+ENLACE AL PDF:
+https://docs.google.com/document/d/1AlqzbrulEiya3eGHiv711-mMpmaNJxhKH4DDUFHe7rw/edit?tab=t.0
