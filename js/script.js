@@ -34,6 +34,20 @@ document.addEventListener('DOMContentLoaded', function () {
     }
 
     camposContacto.forEach(function (item) {
+      if (item.campo.id === 'nombre') {
+        item.campo.addEventListener('input', function () {
+          const posicion = item.campo.selectionStart;
+          const textoHastaCursor = item.campo.value.slice(0, posicion);
+          const nombreSinNumeros = item.campo.value.replace(/[0-9]/g, '');
+
+          if (nombreSinNumeros !== item.campo.value) {
+            item.campo.value = nombreSinNumeros;
+            const nuevaPosicion = textoHastaCursor.replace(/[0-9]/g, '').length;
+            item.campo.setSelectionRange(nuevaPosicion, nuevaPosicion);
+          }
+        });
+      }
+
       item.campo.addEventListener(item.campo.tagName === 'SELECT' ? 'change' : 'input', function () {
         validarCampo(item.campo, item.error);
       });
