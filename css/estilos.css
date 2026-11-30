@@ -878,9 +878,53 @@ main.inicio-main {
   object-fit: initial;
 }
 
+.inicio-audio {
+  max-width: 900px;
+  margin: 0 auto 2rem;
+  padding: 1.5rem;
+  color: #000000;
+  background: linear-gradient(135deg, #d3c9c9, #757070);
+  border-bottom: 4px solid #f01010;
+  border-radius: 12px;
+}
+
+.inicio-audio-cabecera {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.inicio-audio-cabecera h2 {
+  color: #a5262a;
+  font-family: 'Outfit';
+}
+
+.inicio-audio-cabecera p:last-child {
+  margin-bottom: 0;
+}
+
+.inicio-audio-reproductor {
+  display: block;
+  border: 0;
+  border-radius: 12px;
+}
+
+.inicio-audio-enlace {
+  margin: 0.75rem 0 0;
+  text-align: center;
+}
+
+.inicio-audio-enlace a {
+  color: #7d1d22;
+  font-weight: 700;
+}
+
 @media (min-width: 768px) {
   .inicio-main .inicio-seccion {
     padding: 60px 40px;
+  }
+
+  .inicio-audio {
+    padding: 2rem;
   }
 
   .inicio-main .inicio-seccion h2 {
