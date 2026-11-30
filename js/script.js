@@ -3,13 +3,67 @@ document.addEventListener('DOMContentLoaded', function () {
   const confirmacionContacto = document.getElementById('contacto-confirmacion');
 
   if (formularioContacto && confirmacionContacto) {
+    const camposContacto = [
+      { campo: document.getElementById('nombre'), error: document.getElementById('nombre-error') },
+      { campo: document.getElementById('correo'), error: document.getElementById('correo-error') },
+      { campo: document.getElementById('motivo'), error: document.getElementById('motivo-error') },
+      { campo: document.getElementById('mensaje'), error: document.getElementById('mensaje-error') }
+    ];
+
+    // La validación personalizada se activa solo cuando JavaScript está disponible.
+    formularioContacto.noValidate = true;
+
+    function validarCampo(campo, error) {
+      const valor = campo.value.trim();
+      let mensajeError = '';
+
+      if (!valor) {
+        mensajeError = 'Este campo es obligatorio.';
+      } else if (campo.id === 'correo' && campo.validity.typeMismatch) {
+        mensajeError = 'Ingresá un correo electrónico válido.';
+      } else if (campo.id === 'mensaje' && valor.length < 10) {
+        mensajeError = 'El mensaje debe tener al menos 10 caracteres.';
+      } else if (campo.id === 'mensaje' && valor.length > 1000) {
+        mensajeError = 'El mensaje no puede superar los 1000 caracteres.';
+      }
+
+      error.textContent = mensajeError;
+      error.classList.toggle('d-block', Boolean(mensajeError));
+      campo.setAttribute('aria-invalid', String(Boolean(mensajeError)));
+      return !mensajeError;
+    }
+
+    camposContacto.forEach(function (item) {
+      item.campo.addEventListener(item.campo.tagName === 'SELECT' ? 'change' : 'input', function () {
+        validarCampo(item.campo, item.error);
+      });
+    });
+
     formularioContacto.addEventListener('submit', function (evento) {
       evento.preventDefault();
 
+      const formularioValido = camposContacto.reduce(function (valido, item) {
+        return validarCampo(item.campo, item.error) && valido;
+      }, true);
+
+      if (!formularioValido) {
+        const primerCampoInvalido = camposContacto.find(function (item) {
+          return item.campo.getAttribute('aria-invalid') === 'true';
+        });
+        primerCampoInvalido.campo.focus();
+        confirmacionContacto.hidden = true;
+        return;
+      }
+
       const nombre = document.getElementById('nombre').value.trim();
-      confirmacionContacto.textContent = '¡Gracias, ' + nombre + '! Recibimos tu mensaje en esta página.';
+      confirmacionContacto.textContent = '¡Gracias, ' + nombre + '! El formulario se completó correctamente.';
       confirmacionContacto.hidden = false;
       formularioContacto.reset();
+      camposContacto.forEach(function (item) {
+        item.campo.removeAttribute('aria-invalid');
+        item.error.textContent = '';
+        item.error.classList.remove('d-block');
+      });
       confirmacionContacto.focus();
     });
   }

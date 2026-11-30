@@ -73,28 +73,32 @@
           <form id="formulario-contacto">
             <div class="mb-3">
               <label for="nombre" class="form-label">Tu nombre</label>
-              <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="name" required>
+              <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="name" aria-describedby="nombre-error" required>
+              <div class="invalid-feedback" id="nombre-error" aria-live="polite"></div>
             </div>
 
             <div class="mb-3">
               <label for="correo" class="form-label">Tu correo</label>
-              <input class="form-control" type="email" id="correo" name="correo" autocomplete="email" required>
+              <input class="form-control" type="email" id="correo" name="correo" autocomplete="email" aria-describedby="correo-error" required>
+              <div class="invalid-feedback" id="correo-error" aria-live="polite"></div>
             </div>
 
             <div class="mb-3">
               <label for="motivo" class="form-label">¿Qué querés compartir?</label>
-              <select class="form-select" id="motivo" name="motivo" required>
+              <select class="form-select" id="motivo" name="motivo" aria-describedby="motivo-error" required>
                 <option value="" selected disabled>Elegí una opción</option>
                 <option value="consulta">Una consulta</option>
                 <option value="sugerencia">Una sugerencia para la página</option>
                 <option value="opinion">Mi opinión sobre BTS y su arte</option>
                 <option value="otro">Otro mensaje</option>
               </select>
+              <div class="invalid-feedback" id="motivo-error" aria-live="polite"></div>
             </div>
 
             <div class="mb-3">
               <label for="mensaje" class="form-label">Tu mensaje</label>
-              <textarea class="form-control" id="mensaje" name="mensaje" rows="5" minlength="10" required></textarea>
+              <textarea class="form-control" id="mensaje" name="mensaje" rows="5" minlength="10" maxlength="1000" aria-describedby="mensaje-error" required></textarea>
+              <div class="invalid-feedback" id="mensaje-error" aria-live="polite"></div>
             </div>
 
             <button class="btn contacto-enviar" type="submit">Enviar mensaje ♥</button>
