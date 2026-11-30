@@ -60,11 +60,6 @@ header {
   color: #f01010;
 }
 
-.nav-menu li a.active {
-  background-color: #321515;
-  border-left: 3px solid #f01010;
-}
-
 .menu-hamburguesa {
   border: 1px solid #d1d5db;
   padding: 0.45rem 0.7rem;
@@ -246,10 +241,6 @@ footer {
     padding: 1rem;
   }
 
-  .nav-menu li a.active {
-    border-left: 0;
-    box-shadow: inset 0 -2px 0 #f01010;
-  }
 }
 /* ======================= PÁGINA DE TRAYECTORIA =========================== */
 
